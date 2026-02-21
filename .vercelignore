@@ -1,0 +1,10 @@
+.env
+venv/
+__pycache__/
+*.pyc
+.git/
+.vscode/
+node_modules/
+C:\Users\jadam\.gemini\
+test_hf.py
+server.log
