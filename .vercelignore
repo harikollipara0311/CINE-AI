@@ -5,6 +5,5 @@ __pycache__/
 .git/
 .vscode/
 node_modules/
-C:\Users\jadam\.gemini\
 test_hf.py
 server.log
